@@ -1,0 +1,19 @@
+{
+    "name": "tsdev",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "keywords": [],
+    "type": "module",
+    "dependencies": {
+        "@types/node": "^24.5.2"
+    },
+    "devDependencies": {
+        "typescript": "^5.9.2"
+    }
+}
